@@ -1,0 +1,1 @@
+{"dependencies":{"genlayer-js":"^2.1.0","viem":"^2.58.7"},"description":"MemoryJury — an Internet Court jury for Collective Memory records, judged on GenLayer","name":"genlayer-memory-jury","private":true,"scripts":{"demo":"node cli.mjs demo","verdict":"node cli.mjs verdict"},"type":"module","version":"1.0.0"}
